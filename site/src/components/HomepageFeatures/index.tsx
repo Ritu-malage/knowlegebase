@@ -29,6 +29,12 @@ const FeatureList: FeatureItem[] = [
       'Notes on core ML concepts including supervised and unsupervised learning, model evaluation, bias-variance tradeoff, and optimization techniques. Covers essential algorithms, data preprocessing, and theoretical and practical principles that form the basis for applied machine learning.',
     to: '/docs/ML/ml_foundations/',
   },
+  {
+    title: 'Agentic AI',
+    description:
+      'Notes on Agentic AI covering its core ideas, how agents work in loops with tools, and practical uses for automation and problem-solving.',
+    to: '/docs/gen_AI/agentic_ai/',
+  }
 ];
 
 
