@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-ML/ml_foundations/md_utils/introduction" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.9.2">
+<title data-rh="true">Introduction | Knowlegebase</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://ritumalage.github.io/knowlegebase/img/docusaurus-social-card.jpg"><meta data-rh="true" name="twitter:image" content="https://ritumalage.github.io/knowlegebase/img/docusaurus-social-card.jpg"><meta data-rh="true" property="og:url" content="https://ritumalage.github.io/knowlegebase/docs/ML/ml_foundations/md_utils/introduction"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Introduction | Knowlegebase"><meta data-rh="true" name="description" content="- AI"><meta data-rh="true" property="og:description" content="- AI"><link data-rh="true" rel="icon" href="/knowlegebase/img/home-brain-bulb.svg"><link data-rh="true" rel="canonical" href="https://ritumalage.github.io/knowlegebase/docs/ML/ml_foundations/md_utils/introduction"><link data-rh="true" rel="alternate" href="https://ritumalage.github.io/knowlegebase/docs/ML/ml_foundations/md_utils/introduction" hreflang="en"><link data-rh="true" rel="alternate" href="https://ritumalage.github.io/knowlegebase/docs/ML/ml_foundations/md_utils/introduction" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ML","item":"https://ritumalage.github.io/knowlegebase/docs/ML/"},{"@type":"ListItem","position":2,"name":"ML Foundations","item":"https://ritumalage.github.io/knowlegebase/docs/ML/ml_foundations/"},{"@type":"ListItem","position":3,"name":"Introduction","item":"https://ritumalage.github.io/knowlegebase/docs/ML/ml_foundations/md_utils/introduction"}]}</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex.min.css"><link rel="stylesheet" href="/knowlegebase/assets/css/styles.535a231e.css">
+<script src="/knowlegebase/assets/js/runtime~main.20b9669b.js" defer="defer"></script>
+<script src="/knowlegebase/assets/js/main.89f1319a.js" defer="defer"></script>
+</head>
+<body class="navigation-with-keyboard">
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><link rel="preload" as="image" href="/knowlegebase/img/home-brain-bulb.svg"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><nav aria-label="Main" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/knowlegebase/"><div class="navbar__logo"><img src="/knowlegebase/img/home-brain-bulb.svg" alt="knowlegebase Logo" class="themedComponent_mlkZ themedComponent--light_NVdE" height="40" width="40"><img src="/knowlegebase/img/home-brain-bulb.svg" alt="knowlegebase Logo" class="themedComponent_mlkZ themedComponent--dark_xIcU" height="40" width="40"></div><b class="navbar__title text--truncate">Home</b></a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="/knowlegebase/docs/">Docs</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div><div class="navbarSearchContainer_Bca1"></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/knowlegebase/docs/"><span title="Table of Contents" class="linkLabel_WmDU">Table of Contents</span></a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" href="/knowlegebase/docs/ML/"><span title="ML" class="categoryLinkLabel_W154">ML</span></a><button aria-label="Collapse sidebar category &#x27;ML&#x27;" aria-expanded="true" type="button" class="clean-btn menu__caret"></button></div><ul class="menu__list"><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" tabindex="0" href="/knowlegebase/docs/ML/ml_foundations/"><span title="ML Foundations" class="categoryLinkLabel_W154">ML Foundations</span></a><button aria-label="Collapse sidebar category &#x27;ML Foundations&#x27;" aria-expanded="true" type="button" class="clean-btn menu__caret"></button></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" tabindex="0" href="/knowlegebase/docs/ML/ml_foundations/md_utils/introduction"><span title="Introduction" class="linkLabel_WmDU">Introduction</span></a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/knowlegebase/docs/ML/ml_foundations/md_utils/data_preprocessing/"><span title="Data Preprocessing" class="categoryLinkLabel_W154">Data Preprocessing</span></a><button aria-label="Expand sidebar category &#x27;Data Preprocessing&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/knowlegebase/docs/ML/ml_foundations/md_utils/models/"><span title="Models" class="categoryLinkLabel_W154">Models</span></a><button aria-label="Expand sidebar category &#x27;Models&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/knowlegebase/docs/ML/ml_foundations/md_utils/feature_extraction/"><span title="Feature Extraction" class="categoryLinkLabel_W154">Feature Extraction</span></a><button aria-label="Expand sidebar category &#x27;Feature Extraction&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/knowlegebase/docs/ML/ml_foundations/md_utils/model_performance_evaluation/"><span title="Model Performance Evaluation" class="categoryLinkLabel_W154">Model Performance Evaluation</span></a><button aria-label="Expand sidebar category &#x27;Model Performance Evaluation&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li></ul></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/knowlegebase/docs/ML/mlflow/"><span title="MLflow" class="categoryLinkLabel_W154">MLflow</span></a><button aria-label="Expand sidebar category &#x27;MLflow&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li></ul></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/knowlegebase/docs/gen_AI/"><span title="Generative AI" class="categoryLinkLabel_W154">Generative AI</span></a><button aria-label="Expand sidebar category &#x27;Generative AI&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="Breadcrumbs"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="Home page" class="breadcrumbs__link" href="/knowlegebase/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="/knowlegebase/docs/ML/"><span>ML</span></a></li><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="/knowlegebase/docs/ML/ml_foundations/"><span>ML Foundations</span></a></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">Introduction</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>Introduction</h1></header>
+<h1>AI v/s ML vs DL</h1>
+<ul>
+<li class="">AI<!-- -->
+<ul>
+<li class="">AI is the broad field of making machines behave intelligently—like humans.</li>
+<li class="">Goal: Simulate human thinking, reasoning, problem-solving, decision-making.</li>
+<li class="">AI does not have to learn from data. It can work on predefined rules.</li>
+</ul>
+</li>
+<li class="">ML<!-- -->
+<ul>
+<li class="">ML is a subset of AI where systems learn patterns from data instead of being explicitly programmed.</li>
+<li class="">Goal: Enable systems to improve performance automatically with experience.</li>
+<li class="">How it works: You give data → model learns patterns → makes predictions</li>
+</ul>
+</li>
+<li class="">DL<!-- -->
+<ul>
+<li class="">DL is a subset of ML that uses neural networks with many layers (inspired by the human brain).</li>
+<li class="">Goal: Handle complex tasks like images, speech, and language.</li>
+</ul>
+</li>
+</ul>
+<h1>Machine learning Process (Steps to be taken while you build a model)</h1>
+<ul>
+<li class="">Data cleaning &amp; Preprocessing</li>
+<li class="">Exploratory Data Analysis (EDA)</li>
+<li class="">Feature Engineering</li>
+<li class="">Normalize the data</li>
+<li class="">Encode the variables</li>
+<li class="">Train test split</li>
+<li class="">Model selection</li>
+<li class="">Model Training</li>
+<li class="">Model Evaluation</li>
+<li class="">Hyperparameter tuning</li>
+<li class="">Model deployment</li>
+<li class="">Monitoring and Maintainance</li>
+<li class="">Iterate</li>
+</ul>
+<h1>Types of Machine Learning Algorithms</h1>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="1-supervised-learning">1. Supervised Learning<a href="#1-supervised-learning" class="hash-link" aria-label="Direct link to 1. Supervised Learning" title="Direct link to 1. Supervised Learning" translate="no">​</a></h2>
+<ul>
+<li class="">The model is trained with both <strong>inputs (X)</strong> and <strong>outputs (Y)</strong>.</li>
+<li class="">It learns to map inputs to outputs based on the provided labels.</li>
+<li class="">When given unseen data, only the input is provided, and the model predicts the corresponding output.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="2-unsupervised-learning">2. Unsupervised Learning<a href="#2-unsupervised-learning" class="hash-link" aria-label="Direct link to 2. Unsupervised Learning" title="Direct link to 2. Unsupervised Learning" translate="no">​</a></h2>
+<ul>
+<li class="">The dataset is <strong>unlabeled</strong>.</li>
+<li class="">Only inputs are available; no output labels are provided.</li>
+<li class="">The algorithm must discover <strong>patterns, clusters, or structures</strong> within the data.</li>
+<li class="">The possible output categories are unknown beforehand.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="3-reinforcement-learning">3. Reinforcement Learning<a href="#3-reinforcement-learning" class="hash-link" aria-label="Direct link to 3. Reinforcement Learning" title="Direct link to 3. Reinforcement Learning" translate="no">​</a></h2>
+<ul>
+<li class="">The model learns by interacting with an environment.</li>
+<li class="">It receives <strong>rewards or penalties</strong> based on its actions.</li>
+<li class="">The goal is to maximize cumulative rewards through trial and error.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="4-self-supervised-learning">4. Self-Supervised Learning<a href="#4-self-supervised-learning" class="hash-link" aria-label="Direct link to 4. Self-Supervised Learning" title="Direct link to 4. Self-Supervised Learning" translate="no">​</a></h2>
+<ul>
+<li class="">An <strong>unlabeled dataset</strong> is automatically transformed into a labeled one by the model itself.</li>
+<li class="">Commonly used in <strong>Large Language Models (LLMs)</strong>, where manual labeling is impractical due to massive data volumes.</li>
+<li class="">Example: Given the sentence <em>&quot;Elon Musk is the founder of Tesla&quot;</em>, the model can generate:<!-- -->
+<ul>
+<li class="">Feature (X): <em>&quot;Elon Musk is the founder of&quot;</em></li>
+<li class="">Label (Y): <em>&quot;Tesla&quot;</em></li>
+</ul>
+</li>
+<li class="">The primary objective in LLMs is <strong>next-word prediction</strong> or <strong>text completion</strong>, making self-supervised learning highly effective.</li>
+</ul>
+<h1>Applications of ML</h1>
+<ul>
+<li class="">Search engines</li>
+<li class="">Face recognition</li>
+<li class="">Recommendations</li>
+<li class="">Voice translation</li>
+<li class="">Flagging emails as spam</li>
+</ul>
+<h1>Points to remember</h1>
+<ul>
+<li class="">The aim of the model <strong>during training</strong> phase is to <strong>minimize the loss</strong> as much as possible</li>
+<li class="">When the model is trained on the larger dataset the accuracy of the predictions are better</li>
+<li class="">Usually the <strong>training dataset</strong> must be <strong>atleast the magnitude of the no of trainable parameters or more</strong> than that.</li>
+<li class="">Whether your labels are good or bad that will not be used by the model while training. It uses the values in the feature instead.</li>
+<li class="">When the <strong>label</strong> for a particular sample is <strong>missing there must be another class called missing class</strong> and the sample with the missing class must be assigned to this.</li>
+<li class="">The model will be interacting with the feature vector and not the data present in the dataset</li>
+<li class="">Most of the time is spent on dataset creation and in feature engineering process.</li>
+</ul>
+<h1>Variance</h1>
+<ul>
+<li class="">This term is <strong>associated</strong> with the <strong>test dataset</strong></li>
+<li class="">The <strong>difference between the train and test error</strong></li>
+<li class="">For an <strong>overfit model</strong>, the training error will be closer to 0 and test error will be closer to 100 thus the difference between the 2 errors is high, this implies that <strong>variance is high</strong></li>
+<li class="">If the <strong>test error is higher</strong> it implies that the <strong>Variance is higher</strong>.</li>
+</ul>
+<h1>Bias</h1>
+<ul>
+<li class="">This term is <strong>associated</strong> with the <strong>training dataset</strong></li>
+<li class="">Its a measurement of how accurately the model is able to predict and capture the patterns in the training dataset</li>
+<li class="">If <strong>train error is bigher</strong> then it implies it has <strong>higher bias</strong>.</li>
+<li class="">In an <strong>unfit model</strong>, the no of training samples being correctly classified will be lesser, thus the <strong>bias is higher</strong> as the training error will be higher.</li>
+<li class="">In a balanced model bias and variance will be low</li>
+</ul>
+<h1>Prediction Bias</h1>
+<ul>
+<li class=""><strong>Difference between mean of models predictions and mean of ground truth values</strong>.</li>
+<li class="">If there is any significant difference between the mean of ground truth value and mean of models predictions then it implies that the model has some prediction bias.</li>
+<li class="">Prediction bias can be caused by<!-- -->
+<ul>
+<li class="">Noise in the data</li>
+<li class="">Too strong regularization which means that the model is oversimplified which has made the model loose out some important features</li>
+<li class="">Bugs in the model training pipeline</li>
+<li class="">The set of features provided to the model.</li>
+</ul>
+</li>
+</ul>
+<h1>Underfitting</h1>
+<ul>
+<li class="">Most of the points/ <strong>samples present in the training dataset are misclassified</strong>.</li>
+<li class="">The <strong>training error</strong> will be <strong>higher</strong> and <strong>test error</strong> will also be <strong>higher</strong> thus it implies that the <strong>model has high bias and high variance</strong></li>
+</ul>
+<h1>Overfitting</h1>
+<ul>
+<li class="">The model <strong>bi-hearts</strong> so much of <strong>training dataset</strong> such that the model <strong>fails to predict</strong> rightly on <strong>unseen data</strong></li>
+<li class="">Overfit model makes <strong>best predictions on the training data but poor predictions on the new test data</strong>.</li>
+<li class="">There is no general pattern that the model will be able to identify in such situations thus the <strong>model will not be generalized</strong> which results in poor predictions on the newer samples.</li>
+<li class="">When the model is provided with the sample that is a part of the training sample the predictions will be 100% however when its run on unseen data it will be bad</li>
+<li class="">The training error will be very less and test error will be higher thus it implies that the model has <strong>low bias and high variance</strong></li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="causes-for-overfitting">Causes for overfitting<a href="#causes-for-overfitting" class="hash-link" aria-label="Direct link to Causes for overfitting" title="Direct link to Causes for overfitting" translate="no">​</a></h2>
+<ul>
+<li class="">Training dataset <strong>doesnt represent the real life data</strong></li>
+<li class="">The <strong>model</strong> is too <strong>complex</strong></li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-to-overcome-overfitting">How to overcome overfitting<a href="#how-to-overcome-overfitting" class="hash-link" aria-label="Direct link to How to overcome overfitting" title="Direct link to How to overcome overfitting" translate="no">​</a></h2>
+<ul>
+<li class="">Early stopping</li>
+<li class="">Regularization</li>
+<li class="">Dropout</li>
+</ul>
+<h1>Generalization</h1>
+<ul>
+<li class="">A model is said to have <strong>generalized</strong> when it performs well on both the <strong>training data</strong> and the <strong>test data</strong>.</li>
+<li class="">If the model performs well only on the training set but poorly on the test set, it indicates <strong>overfitting</strong> — the model has essentially memorized the training data instead of learning general patterns.</li>
+<li class="">Generalization is the <strong>opposite of overfitting</strong>.</li>
+<li class="">A well-generalized model makes <strong>accurate predictions on unseen data</strong>.</li>
+<li class="">Poor generalization can also occur when both training and test accuracy are low, which may suggest <strong>underfitting</strong> (the model is too simple to capture the underlying patterns).</li>
+</ul>
+<h1>Generalization Curve</h1>
+<ul>
+<li class="">A <strong>generalization curve</strong> plots both <strong>training loss</strong> and <strong>validation loss</strong> against the number of training iterations.</li>
+<li class="">It is a useful tool for detecting <strong>overfitting</strong>.</li>
+<li class="">If both curves decrease steadily over iterations, it indicates that the model is fitting well and generalizing properly.</li>
+<li class="">If the curves diverge — for example, training loss continues to decrease while validation loss begins to increase — this signals <strong>overfitting</strong>, meaning the model is memorizing the training data rather than learning general patterns.</li>
+</ul>
+<p><img decoding="async" loading="lazy" alt="&amp;quot;Generalization Curve&amp;quot;" src="data:image/png;base64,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" width="361" height="276" class="img_ev3q"></p>
+<h1>Loss curve</h1>
+<ul>
+<li class="">During model training, it is important to monitor the <strong>loss curve</strong> to check whether the model has <strong>converged</strong>.</li>
+<li class="">A loss curve is a graph that illustrates how the <strong>loss value changes</strong> over the course of training iterations.</li>
+<li class="">By observing the curve, you can determine if the model is improving and when it has reached a point where further training yields minimal change.</li>
+</ul>
+<p><img decoding="async" loading="lazy" alt="Diagram" src="/knowlegebase/assets/images/loss_curve-a5c4d46e57041b17dd141be643d5f4f7.png" width="363" height="302" class="img_ev3q"></p>
+<ul>
+<li class="">In the graph above, the loss decreases gradually. Toward the end, the reduction becomes very small, indicating that the model has <strong>converged</strong> and additional training may not significantly improve performance.</li>
+<li class="">Loss functions for linear models like linear regression will always produce a convex surface. It will be a graph plotted against feature1, weight, bias as shown below.</li>
+</ul>
+<p><img decoding="async" loading="lazy" src="/knowlegebase/assets/images/convexity-e7111b74b8f32a0975f9ccaf0f9d0b74.png" width="2814" height="2367" class="img_ev3q"></p>
+<h1>Gradient Descent</h1>
+<ul>
+<li class="">It is a technique that <strong>iteratively finds the right values for weights and biases</strong> that produces a model such that the loss/ error is the least.</li>
+<li class="">Lower the loss higher the accuracy of the models predictions.</li>
+<li class="">You start off by setting the values for the weight and bias value to 0.</li>
+<li class="">Then calculate the models loss.</li>
+<li class="">In the next iteration the values of weight and bias are adjusted using calculus and we follow the same procedure of recomputing the loss.</li>
+<li class=""><strong>Adjust</strong> the weights and the bias value <strong>until</strong> the model returns a <strong>loss</strong> that is <strong>extremely small or until the loss cant be reduced futher</strong> more.</li>
+<li class="">Once the model has reached a point where <strong>changes</strong> in the model <strong>parameters are hardly affecting the models loss</strong>, then we say that the <strong>model has converged</strong>.</li>
+</ul>
+<p><img decoding="async" loading="lazy" alt="Gradient Descent flow" src="/knowlegebase/assets/images/gradient_descent-cf2109fe555f10d11321cd6c74fe3bff.png" width="631" height="316" class="img_ev3q"></p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-are-the-new-weights-and-bias-computed-in-gradient-descent">How are the new weights and bias computed in gradient descent?<a href="#how-are-the-new-weights-and-bias-computed-in-gradient-descent" class="hash-link" aria-label="Direct link to How are the new weights and bias computed in gradient descent?" title="Direct link to How are the new weights and bias computed in gradient descent?" translate="no">​</a></h2>
+<ul>
+<li class=""><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mi>e</mi><mi>w</mi><mi>W</mi><mi>e</mi><mi>i</mi><mi>g</mi><mi>h</mi><mi>t</mi><mo>=</mo><mi>O</mi><mi>l</mi><mi>d</mi><mi>W</mi><mi>e</mi><mi>i</mi><mi>g</mi><mi>h</mi><mi>t</mi><mo>−</mo><mo stretchy="false">(</mo><mi>α</mi><mo>∗</mo><mi>O</mi><mi>l</mi><mi>d</mi><mi>W</mi><mi>e</mi><mi>i</mi><mi>g</mi><mi>h</mi><mi>t</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">New Weight = Old Weight - (\alpha * Old Weight)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em"></span><span class="mord mathnormal" style="margin-right:0.109em">N</span><span class="mord mathnormal">e</span><span class="mord mathnormal" style="margin-right:0.0269em">w</span><span class="mord mathnormal" style="margin-right:0.1389em">W</span><span class="mord mathnormal">e</span><span class="mord mathnormal">i</span><span class="mord mathnormal" style="margin-right:0.0359em">g</span><span class="mord mathnormal">h</span><span class="mord mathnormal">t</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em"></span><span class="mord mathnormal" style="margin-right:0.0278em">O</span><span class="mord mathnormal" style="margin-right:0.0197em">l</span><span class="mord mathnormal">d</span><span class="mord mathnormal" style="margin-right:0.1389em">W</span><span class="mord mathnormal">e</span><span class="mord mathnormal">i</span><span class="mord mathnormal" style="margin-right:0.0359em">g</span><span class="mord mathnormal">h</span><span class="mord mathnormal">t</span><span class="mspace" style="margin-right:0.2222em"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0037em">α</span><span class="mspace" style="margin-right:0.2222em"></span><span class="mbin">∗</span><span class="mspace" style="margin-right:0.2222em"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mord mathnormal" style="margin-right:0.0278em">O</span><span class="mord mathnormal" style="margin-right:0.0197em">l</span><span class="mord mathnormal">d</span><span class="mord mathnormal" style="margin-right:0.1389em">W</span><span class="mord mathnormal">e</span><span class="mord mathnormal">i</span><span class="mord mathnormal" style="margin-right:0.0359em">g</span><span class="mord mathnormal">h</span><span class="mord mathnormal">t</span><span class="mclose">)</span></span></span></span></li>
+<li class=""><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mi>e</mi><mi>w</mi><mi>B</mi><mi>i</mi><mi>a</mi><mi>s</mi><mo>=</mo><mi>O</mi><mi>l</mi><mi>d</mi><mi>B</mi><mi>i</mi><mi>a</mi><mi>s</mi><mo>−</mo><mo stretchy="false">(</mo><mi>α</mi><mo>∗</mo><mi>O</mi><mi>l</mi><mi>d</mi><mi>B</mi><mi>i</mi><mi>a</mi><mi>s</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">New Bias = Old Bias - (\alpha * Old Bias)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em"></span><span class="mord mathnormal" style="margin-right:0.109em">N</span><span class="mord mathnormal">e</span><span class="mord mathnormal" style="margin-right:0.0269em">w</span><span class="mord mathnormal" style="margin-right:0.0502em">B</span><span class="mord mathnormal">ia</span><span class="mord mathnormal">s</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.7778em;vertical-align:-0.0833em"></span><span class="mord mathnormal" style="margin-right:0.0278em">O</span><span class="mord mathnormal" style="margin-right:0.0197em">l</span><span class="mord mathnormal">d</span><span class="mord mathnormal" style="margin-right:0.0502em">B</span><span class="mord mathnormal">ia</span><span class="mord mathnormal">s</span><span class="mspace" style="margin-right:0.2222em"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0037em">α</span><span class="mspace" style="margin-right:0.2222em"></span><span class="mbin">∗</span><span class="mspace" style="margin-right:0.2222em"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mord mathnormal" style="margin-right:0.0278em">O</span><span class="mord mathnormal" style="margin-right:0.0197em">l</span><span class="mord mathnormal">d</span><span class="mord mathnormal" style="margin-right:0.0502em">B</span><span class="mord mathnormal">ia</span><span class="mord mathnormal">s</span><span class="mclose">)</span></span></span></span></li>
+<li class="">Where,<!-- -->
+<ul>
+<li class=""><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi></mrow><annotation encoding="application/x-tex">\alpha</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em"></span><span class="mord mathnormal" style="margin-right:0.0037em">α</span></span></span></span> : Learning Rate</li>
+</ul>
+</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-to-check-if-the-model-has-converged-or-not">How to check if the model has converged or not?<a href="#how-to-check-if-the-model-has-converged-or-not" class="hash-link" aria-label="Direct link to How to check if the model has converged or not?" title="Direct link to How to check if the model has converged or not?" translate="no">​</a></h2>
+<ul>
+<li class="">You need to continue training the model <strong>until</strong> the <strong>loss does not fluctuate</strong> and <strong>remains stable</strong>.</li>
+</ul>
+<h1>Hyper parameters</h1>
+<ul>
+<li class="">Variables that <strong>control</strong> different aspects of the <strong>training process</strong>.</li>
+<li class="">Eg: Learning rate, Batch Size, Epochs .etc.</li>
+<li class="">It is <strong>set</strong> even <strong>before</strong> the <strong>training begins</strong></li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="1-epochs">1. Epochs<a href="#1-epochs" class="hash-link" aria-label="Direct link to 1. Epochs" title="Direct link to 1. Epochs" translate="no">​</a></h2>
+<ul>
+<li class="">An Epoch means that the model has <strong>processed very sample</strong> in the training set <strong>once</strong>.</li>
+<li class="">For eg: if the training set has 1000 samples and the mini batch size is 100, then each iteration will use 100 samples to update the weights and bias value and it takes 10 such iterations in order to process all the samples present in the training dataset as 10 iterations x 100 samples = 1000 samples. This implies that 10 iterations are needed to complete 1 epoch.</li>
+<li class="">Higher its value more the time it takes to train, and usually better will be the model.</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-to-decide-the-number-of-epochs-needed-for-the-model-to-converge">How to decide the number of epochs needed for the model to converge?<a href="#how-to-decide-the-number-of-epochs-needed-for-the-model-to-converge" class="hash-link" aria-label="Direct link to How to decide the number of epochs needed for the model to converge?" title="Direct link to How to decide the number of epochs needed for the model to converge?" translate="no">​</a></h3>
+<ul>
+<li class=""><strong>Trial and error</strong> as it differs for each model, and type of data.</li>
+<li class="">But, in general <strong>more number of epochs produces a better model</strong> but takes <strong>more time</strong> to train.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="2-learning-rate">2. Learning Rate<a href="#2-learning-rate" class="hash-link" aria-label="Direct link to 2. Learning Rate" title="Direct link to 2. Learning Rate" translate="no">​</a></h2>
+<ul>
+<li class="">It is the one that determines how quickly the model should converge.</li>
+<li class="">It determines the <strong>magnitude of the change that must be made to the weights and bias</strong> during each step of the gradient decent process.</li>
+<li class="">Its a floating point number</li>
+<li class="">If the <strong>learning rate</strong> is to <strong>low</strong> it means that the model will take <strong>longer time to converge</strong> as the updation in weights and bias will be happening by tiny steps</li>
+<li class="">If the <strong>learning rate</strong> is too <strong>high</strong>, the <strong>model will never converge</strong>, might cross the point of convergence and will result in bouncing the bias and weights(fluctuations).</li>
+<li class="">Thus you need to choose the learning rate such that its <strong>not too high nor too low</strong> so that model converges quickly at a decent pace.</li>
+<li class="">When the <strong>learning rate</strong> is too <strong>big</strong> the <strong>weights will keep bouncing</strong> thus the time taken for training will be higher, as you will not reach the convergence point.</li>
+<li class="">How Loss graph changes with different learning rates is given below.</li>
+</ul>
+<p><img decoding="async" loading="lazy" src="/knowlegebase/assets/images/learning_rate_graph-390d09b96cd670ca4d083e51a8121173.png" width="1920" height="1080" class="img_ev3q"></p>
+<ul>
+<li class="">Learning rate and regularization rate often pull the weights in the opposite direction.</li>
+<li class="">Higher the learning rate will usually pull the weight away from 0 and higher the regularization rate will pull the weights towards 0</li>
+<li class="">Higher the regularization rate wrt learning rate will result in model that depends on the features which have lower weight. On the other hand if learning rate is too big wrt regularization rate then the features which have stronger weights will be influencing the model predictions.</li>
+<li class="">Thus your aim is to find an equilibium  value between the learning rate and regularization rate</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="3-batch-size">3. Batch Size<a href="#3-batch-size" class="hash-link" aria-label="Direct link to 3. Batch Size" title="Direct link to 3. Batch Size" translate="no">​</a></h2>
+<ul>
+<li class="">Its a hyperparameter</li>
+<li class="">Refers to the <strong>number of samples the model processes before it updates the models weights and bias</strong>.</li>
+<li class="">Note the <strong>model does not calculate the loss for each and every sample</strong> present in the dataset before it updates the weights and bias values. This is because the size of the dataset will be very huge, thus its impractical to calulate the loss for very sample before it updates the model parameters. Thus it does it in batches.</li>
+<li class="">The batch size values <strong>depends on the dataset</strong> and also the available <strong>compute resources</strong>.</li>
+<li class="">Smaller batch size will behave like SGD and larger size will behave like full batch gradient descent.</li>
+<li class="">When the <strong>dataset has many outliers</strong> it is better to have a <strong>bigger batch size</strong> because by averaging the gradients together the negative effects that the outlier will have on the training set will reduce.</li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="types-of-batches">Types of Batches<a href="#types-of-batches" class="hash-link" aria-label="Direct link to Types of Batches" title="Direct link to Types of Batches" translate="no">​</a></h3>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="full-batch">Full Batch<a href="#full-batch" class="hash-link" aria-label="Direct link to Full Batch" title="Direct link to Full Batch" translate="no">​</a></h4>
+<ul>
+<li class="">The <strong>batch size</strong> will be <strong>equal</strong> to the <strong>number of training samples</strong>.</li>
+<li class="">This means that once <strong>all the samples in the dataset are processed</strong> thats when the parameters like the <strong>weights and bias will get updated</strong>.</li>
+<li class="">This is <strong>not feasible</strong> when the <strong>training size is very huge.</strong></li>
+<li class="">For eg: If the dataset has 1000 samples and the number of epochs is 20. This means that in each epoch all the 1000 samples will be processed and after which the weights and bias will get updated. This means that 20 times the parameters will get updated.</li>
+</ul>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="stochastic-gradient-descent">Stochastic gradient descent<a href="#stochastic-gradient-descent" class="hash-link" aria-label="Direct link to Stochastic gradient descent" title="Direct link to Stochastic gradient descent" translate="no">​</a></h4>
+<ul>
+<li class="">Abreviated as SGD</li>
+<li class="">It uses a single sample per iteration. This means that <strong>batch size is 1</strong> and the <strong>parameters will be updated after each sample is processed</strong>.</li>
+<li class="">For eg: If the dataset has 1000 samples and no of epochs is 20, then 1 epoch will be done after seeing 1000 samples. So in 1 epoch 1000 times the parameters are updated. Thus in 20 epochs 1000x20=20,000 updations will happen. Thus lots of <strong>fluctuations</strong> can be seen.</li>
+<li class="">This sample is chosen at random.</li>
+<li class="">It works but is very noisy. This means that since only 1 sample is given the amount of variation that exists during the training will be high thus the loss will start to fluctuate per iteration. Therefore, the loss graph will be varrying.</li>
+<li class="">The amount of noise/ fluctuations is comparatively lesser in this approach.</li>
+</ul>
+<p><img decoding="async" loading="lazy" alt="Stochastic Gradient Descent" src="/knowlegebase/assets/images/stochastic_gradient-6f6e6167ea3f88ca7ae85834e7e04f66.png" width="612" height="478" class="img_ev3q"></p>
+<h4 class="anchor anchorTargetStickyNavbar_Vzrq" id="mini-batch-stochastic-gradient">Mini Batch stochastic gradient<a href="#mini-batch-stochastic-gradient" class="hash-link" aria-label="Direct link to Mini Batch stochastic gradient" title="Direct link to Mini Batch stochastic gradient" translate="no">​</a></h4>
+<ul>
+<li class="">Abreviated as mini batch SGD.</li>
+<li class="">It lies between full batch and Stochastic Gradient</li>
+<li class="">Here the <strong>batch size</strong> will be <strong>greater than 1 and less than N</strong> where N is the total number of samples.</li>
+<li class="">The model chooses the samples to be included in each batch at random, averages their gradients and then updates the weights and bias once per iteration.</li>
+<li class="">For eg: If the training set has 1000 samples, the mini batch size is 100, and the no of epochs is 20 then, after visiting every 100 samples the parameters will get updated. And no of iteration it will require to complete 1 epoch will be 1000/20 = 50 iterations. In each iteration there will be 100 samples processed thus 50 updations will happen in each epoch. And 50x20=200 updations will happen in 20 epochs.</li>
+</ul>
+<p><img decoding="async" loading="lazy" alt="Mini Batch Stochastic Gradient Descent" src="/knowlegebase/assets/images/min_batch_stochastic_gradient-01e9c3120688744bd04d880bcf4ecbdb.png" width="628" height="481" class="img_ev3q"></p>
+<h1>Parameters</h1>
+<ul>
+<li class="">Variables that are <strong>part of the model</strong></li>
+<li class="">Eg: Weight, Bias</li>
+</ul>
+<h1>Exploding Gradient</h1>
+<ul>
+<li class="">Using gradient descent, we update model parameters such as weights and biases.</li>
+<li class="">If the gradients become excessively large, the updates will also be large, causing the model to <strong>overshoot</strong> optimal values.</li>
+<li class="">This leads to an unstable training process where the model may <strong>bounce around</strong> instead of steadily approaching convergence.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-to-avoid-exploding-gradient">How to avoid Exploding gradient<a href="#how-to-avoid-exploding-gradient" class="hash-link" aria-label="Direct link to How to avoid Exploding gradient" title="Direct link to How to avoid Exploding gradient" translate="no">​</a></h2>
+<ul>
+<li class="">Clipping</li>
+<li class="">Normalization</li>
+<li class="">Having smaller learning rates</li>
+</ul>
+<h1>Vanishing Gradient</h1>
+<ul>
+<li class="">Occurs when gradients become extremely small, effectively <strong>disappearing</strong> during training.</li>
+<li class="">In backpropagation, although computations continue, the returned gradient values are <strong>tiny</strong>.</li>
+<li class="">As a result, the <strong>earlier layers</strong> in the network receive very minimal updates.</li>
+<li class="">This leads to slow learning or the model getting <strong>stuck</strong>, preventing effective convergence.</li>
+</ul>
+<h1>Correlation</h1>
+<ul>
+<li class="">One of the important steps in ML is to determine which among the <strong>features</strong> are correlated/ <strong>related</strong> with the output label i.e. which of the features values affects the outcome?</li>
+<li class=""><strong>Range</strong> of the correlation value lies between <strong>[-1, 1]</strong>.</li>
+<li class="">Where,<!-- -->
+<ul>
+<li class=""><code>\&gt;0</code> : Positive correlation. As the <strong>feature1</strong> value <strong>increases</strong> the <strong>feature2</strong> value will also <strong>increases</strong>.</li>
+<li class=""><code>&lt;0</code> : Negative correlation. As the <strong>feature1</strong> value <strong>increases</strong> the <strong>feature2</strong> value will <strong>decrease</strong> or vice versa.</li>
+<li class="">=0 : <strong>No correlation</strong> exists between the 2 given features.</li>
+</ul>
+</li>
+<li class="">Note correlation can be <strong>computed with numerical columns only</strong>, if categorical exists they must be encoded using some encoding methods.</li>
+</ul>
+<div class="language-python codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-python codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token keyword" style="color:#00009f">import</span><span class="token plain"> seaborn </span><span class="token keyword" style="color:#00009f">as</span><span class="token plain"> sns</span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">correlation_matrix </span><span class="token operator" style="color:#393A34">=</span><span class="token plain"> df</span><span class="token punctuation" style="color:#393A34">.</span><span class="token plain">corr</span><span class="token punctuation" style="color:#393A34">(</span><span class="token punctuation" style="color:#393A34">)</span><span class="token plain"></span><br></span><span class="token-line" style="color:#393A34"><span class="token plain">sns</span><span class="token punctuation" style="color:#393A34">.</span><span class="token plain">heatmap</span><span class="token punctuation" style="color:#393A34">(</span><span class="token plain">correlation_matrix</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain"> cmap</span><span class="token operator" style="color:#393A34">=</span><span class="token string" style="color:#e3116c">&quot;Blues&quot;</span><span class="token punctuation" style="color:#393A34">,</span><span class="token plain"> annot</span><span class="token operator" style="color:#393A34">=</span><span class="token boolean" style="color:#36acaa">True</span><span class="token punctuation" style="color:#393A34">)</span><br></span></code></pre></div></div>
+<h1>Binning</h1>
+<ul>
+<li class="">Also called bucketing or discretization.</li>
+<li class="">Its a feature engineering technique</li>
+<li class="">We are grouping the values and putting them in the bin</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="when-to-use-binning">When to Use Binning?<a href="#when-to-use-binning" class="hash-link" aria-label="Direct link to When to Use Binning?" title="Direct link to When to Use Binning?" translate="no">​</a></h2>
+<ul>
+<li class="">Useful when the linear relationship between features and labels is weak or nonexistent.</li>
+<li class="">Effective when feature values are naturally clustered.</li>
+<li class="">Each bin is assigned a separate weight by the model.</li>
+<li class="">Each bin should contain a sufficient number of samples to be meaningful.</li>
+<li class="">Helps in converting <strong>continuous data into categorical data</strong>.<!-- -->
+<ul>
+<li class="">Example: If age is the feature, bins could be defined as:<!-- -->
+<ul>
+<li class="">Bin 1: Ages 0–10</li>
+<li class="">Bin 2: Ages 10–50</li>
+<li class="">Bin 3: Ages 50+</li>
+</ul>
+</li>
+<li class="">Here, continuous values are transformed into discrete categories (similar to histogram bins).</li>
+</ul>
+</li>
+<li class="">Not suitable for all applications; works best when dividing continuous values into bins provides more insight than raw values.</li>
+<li class="">Example:<!-- -->
+<ul>
+<li class=""><strong>Play Store Downloads</strong>: Exact values like 22, 77, or 3,000,000 are sparse and not very informative. Instead, bins such as 0–1000 downloads, 1000–5000 downloads, etc., make the data more interpretable.</li>
+</ul>
+</li>
+<li class="">The <strong>ranges/categories must be continuous</strong>, just like the X-axis values in a histogram.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="advantages-of-binning">Advantages of binning<a href="#advantages-of-binning" class="hash-link" aria-label="Direct link to Advantages of binning" title="Direct link to Advantages of binning" translate="no">​</a></h2>
+<ul>
+<li class="">To <strong>handle outliers</strong>. Sometimes the values might be very huge due to binning it might be reduced.</li>
+</ul>
+<h1>Quantile Bucketing</h1>
+<ul>
+<li class="">It creates boundaries such that <strong>each bucket</strong> has exact or approximately <strong>equal no of samples</strong></li>
+<li class="">It usually <strong>hides the outliers</strong></li>
+<li class="">This implies that the <strong>range of each bucket need not be the same</strong></li>
+<li class="">Difference between equal and quantitle bucketing is shown below</li>
+</ul>
+<p><img decoding="async" loading="lazy" alt="&amp;quot;Equal Sized Bucketing&amp;quot;" src="/knowlegebase/assets/images/equal_sized_buckets-a546625970ebdd10307433be8fe33be2.png" width="808" height="592" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="&amp;quot;Quantile Bucketing&amp;quot;" src="/knowlegebase/assets/images/quantile_bucketing-dd060eb7cde451103eabd0a9e30ac2ff.png" width="804" height="585" class="img_ev3q"></p>
+<h1>Clipping</h1>
+<ul>
+<li class="">A technique used for <strong>handling outliers</strong> in data.</li>
+<li class="">Can be applied by either:<!-- -->
+<ul>
+<li class=""><strong>Removing</strong> values that fall below the minimum threshold, or</li>
+<li class=""><strong>Adjusting</strong> values outside the threshold range to the nearest boundary.</li>
+</ul>
+</li>
+<li class="">Example: If the valid range is <strong>20–30</strong>, then:<!-- -->
+<ul>
+<li class="">Values <code>&lt;</code> 20 are clipped to 20.</li>
+<li class="">Values <code>&gt;</code> 30 are clipped to 30.</li>
+</ul>
+</li>
+<li class="">Helps in reducing the influence of <strong>extreme outliers</strong> on the model.</li>
+<li class="">Essentially, it <strong>caps values</strong> at the defined minimum or maximum limits based on requirements.</li>
+</ul>
+<h1>Feature crosses</h1>
+<ul>
+<li class="">Crossing 2 or more categorical features.</li>
+<li class="">Taking cartesian <strong>product of 2 or more features</strong></li>
+<li class="">For eg: Consider a leaf dataset with 2 features edges(with values smooth, toothed, lobed) and arragments(with values opposite, alternate). One hot encoding of smooth will be 1,0,0 and opposite will be 1,0. Feature cross of smooth_opposite = (1,0,0)x(1,0)</li>
+<li class="">Usually used when 2 features together when grouped makes more sense.</li>
+<li class="">Will need some domain knowledge</li>
+</ul>
+<h1>Regularization</h1>
+<ul>
+<li class="">Regularization is a technique used to <strong>reduce overfitting</strong> and improve the <strong>generalization</strong> ability of a model.</li>
+<li class="">It typically <strong>lowers accuracy on the training set</strong> but improves accuracy on the <strong>test set</strong>, ensuring better performance on unseen data.</li>
+<li class="">The parameter <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi></mrow><annotation encoding="application/x-tex">\lambda</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em"></span><span class="mord mathnormal">λ</span></span></span></span> is known as the <strong>regularization rate</strong>:<!-- -->
+<ul>
+<li class="">A higher <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi></mrow><annotation encoding="application/x-tex">\lambda</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em"></span><span class="mord mathnormal">λ</span></span></span></span> increases the influence of regularization, reducing overfitting and encouraging weights to follow a more <strong>normal distribution</strong>.</li>
+<li class="">A <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi></mrow><annotation encoding="application/x-tex">\lambda</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em"></span><span class="mord mathnormal">λ</span></span></span></span> of 0 means <strong>no regularization</strong>, so the model focuses solely on minimizing loss without considering complexity.</li>
+</ul>
+</li>
+<li class="">Choosing the right <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi></mrow><annotation encoding="application/x-tex">\lambda</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em"></span><span class="mord mathnormal">λ</span></span></span></span> depends on the <strong>dataset and problem context</strong>.</li>
+<li class="">Regularization helps in preventing the model from assigning excessively large weights, which can lead to unstable training and poor generalization.</li>
+<li class="">How does low and higher regularization looks like is shown in the below diagram</li>
+</ul>
+<p><img decoding="async" loading="lazy" alt="&amp;quot;Low and High Regularization&amp;quot;" src="/knowlegebase/assets/images/regularization-633d9dd054747b6b83bce9e75fe89102.png" width="1210" height="656" class="img_ev3q"></p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="types-of-regularization">Types of Regularization<a href="#types-of-regularization" class="hash-link" aria-label="Direct link to Types of Regularization" title="Direct link to Types of Regularization" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="1-l1-regularization">1. L1 regularization<a href="#1-l1-regularization" class="hash-link" aria-label="Direct link to 1. L1 regularization" title="Direct link to 1. L1 regularization" translate="no">​</a></h3>
+<ul>
+<li class="">Also called as <strong>LASSO</strong>(Least absolute shrinkage and selection operator) regularization</li>
+<li class="">It <strong>adds an absolute values of the weights as penalty to the loss function</strong> i.e <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>∑</mo><mi mathvariant="normal">∣</mi><msub><mi>w</mi><mi>i</mi></msub><mi mathvariant="normal">∣</mi></mrow><annotation encoding="application/x-tex">\lambda \sum |w_i|</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mord mathnormal">λ</span><span class="mspace" style="margin-right:0.1667em"></span><span class="mop op-symbol small-op" style="position:relative;top:0em">∑</span><span class="mspace" style="margin-right:0.1667em"></span><span class="mord">∣</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0269em">w</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em"><span style="top:-2.55em;margin-left:-0.0269em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em"><span></span></span></span></span></span></span><span class="mord">∣</span></span></span></span> to the loss function</li>
+<li class="">L1 regularization = <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>∑</mo><mo stretchy="false">(</mo><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><msub><mover accent="true"><mi>y</mi><mo>^</mo></mover><mi>i</mi></msub><msup><mo stretchy="false">)</mo><mn>2</mn></msup><mo>+</mo><mi>λ</mi><mo>∑</mo><mi mathvariant="normal">∣</mi><msub><mi>w</mi><mi>i</mi></msub><mi mathvariant="normal">∣</mi></mrow><annotation encoding="application/x-tex">\frac{1}{n}\sum (y_i - \hat y_i)^2 + \lambda \sum |w_i|</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.1901em;vertical-align:-0.345em"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em"><span style="top:-2.655em"><span class="pstrut" style="height:3em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span style="top:-3.23em"><span class="pstrut" style="height:3em"></span><span class="frac-line" style="border-bottom-width:0.04em"></span></span><span style="top:-3.394em"><span class="pstrut" style="height:3em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.1667em"></span><span class="mop op-symbol small-op" style="position:relative;top:0em">∑</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em">y</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em"></span></span><span class="base"><span class="strut" style="height:1.0641em;vertical-align:-0.25em"></span><span class="mord"><span class="mord accent"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6944em"><span style="top:-3em"><span class="pstrut" style="height:3em"></span><span class="mord mathnormal" style="margin-right:0.0359em">y</span></span><span style="top:-3em"><span class="pstrut" style="height:3em"></span><span class="accent-body" style="left:-0.1944em"><span class="mord">^</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1944em"><span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em"><span></span></span></span></span></span></span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em"><span style="top:-3.063em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em"></span><span class="mord mathnormal">λ</span><span class="mspace" style="margin-right:0.1667em"></span><span class="mop op-symbol small-op" style="position:relative;top:0em">∑</span><span class="mspace" style="margin-right:0.1667em"></span><span class="mord">∣</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0269em">w</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em"><span style="top:-2.55em;margin-left:-0.0269em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em"><span></span></span></span></span></span></span><span class="mord">∣</span></span></span></span></li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="2-l2-regularization">2. L2 Regularization<a href="#2-l2-regularization" class="hash-link" aria-label="Direct link to 2. L2 Regularization" title="Direct link to 2. L2 Regularization" translate="no">​</a></h3>
+<ul>
+<li class="">Also called as <strong>Ridge Regularization</strong></li>
+<li class="">It adds an <strong>Square values of the weights as penalty</strong> to the loss function i.e <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>∑</mo><mo stretchy="false">(</mo><msubsup><mi>w</mi><mi>i</mi><mn>2</mn></msubsup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\lambda \sum (w_i^2)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0728em;vertical-align:-0.2587em"></span><span class="mord mathnormal">λ</span><span class="mspace" style="margin-right:0.1667em"></span><span class="mop op-symbol small-op" style="position:relative;top:0em">∑</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0269em">w</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8141em"><span style="top:-2.4413em;margin-left:-0.0269em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span><span style="top:-3.063em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2587em"><span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span> to the loss function</li>
+<li class="">L2 regularization = <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mi>n</mi></mfrac><mo>∑</mo><mo stretchy="false">(</mo><mo stretchy="false">(</mo><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><msub><mover accent="true"><mi>y</mi><mo>^</mo></mover><mi>i</mi></msub><msup><mo stretchy="false">)</mo><mn>2</mn></msup><mo stretchy="false">)</mo><mo>+</mo><mi>λ</mi><mo>∑</mo><mo stretchy="false">(</mo><msubsup><mi>w</mi><mi>i</mi><mn>2</mn></msubsup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\frac{1}{n}\sum ((y_i-\hat y_i)^2) + \lambda \sum (w_i^2)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.1901em;vertical-align:-0.345em"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8451em"><span style="top:-2.655em"><span class="pstrut" style="height:3em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span style="top:-3.23em"><span class="pstrut" style="height:3em"></span><span class="frac-line" style="border-bottom-width:0.04em"></span></span><span style="top:-3.394em"><span class="pstrut" style="height:3em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">1</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.345em"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.1667em"></span><span class="mop op-symbol small-op" style="position:relative;top:0em">∑</span><span class="mopen">((</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0359em">y</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em"></span></span><span class="base"><span class="strut" style="height:1.0641em;vertical-align:-0.25em"></span><span class="mord"><span class="mord accent"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6944em"><span style="top:-3em"><span class="pstrut" style="height:3em"></span><span class="mord mathnormal" style="margin-right:0.0359em">y</span></span><span style="top:-3em"><span class="pstrut" style="height:3em"></span><span class="accent-body" style="left:-0.1944em"><span class="mord">^</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1944em"><span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em"><span></span></span></span></span></span></span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em"><span style="top:-3.063em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em"></span></span><span class="base"><span class="strut" style="height:1.0728em;vertical-align:-0.2587em"></span><span class="mord mathnormal">λ</span><span class="mspace" style="margin-right:0.1667em"></span><span class="mop op-symbol small-op" style="position:relative;top:0em">∑</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0269em">w</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8141em"><span style="top:-2.4413em;margin-left:-0.0269em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span><span style="top:-3.063em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2587em"><span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span></li>
+<li class="">If <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mn>1</mn><mo>=</mo><mn>0.2</mn></mrow><annotation encoding="application/x-tex">w1=0.2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em"></span><span class="mord mathnormal" style="margin-right:0.0269em">w</span><span class="mord">1</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.6444em"></span><span class="mord">0.2</span></span></span></span>, then <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><msup><mn>1</mn><mn>2</mn></msup><mo>=</mo><mn>0.04</mn></mrow><annotation encoding="application/x-tex">w1^2 = 0.04</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em"></span><span class="mord mathnormal" style="margin-right:0.0269em">w</span><span class="mord"><span class="mord">1</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em"><span style="top:-3.063em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.6444em"></span><span class="mord">0.04</span></span></span></span>, <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mn>2</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">w2 = 5</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6444em"></span><span class="mord mathnormal" style="margin-right:0.0269em">w</span><span class="mord">2</span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.6444em"></span><span class="mord">5</span></span></span></span> then <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>25</mn></mrow><annotation encoding="application/x-tex">w2^2 = 25</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8141em"></span><span class="mord mathnormal" style="margin-right:0.0269em">w</span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em"><span style="top:-3.063em;margin-right:0.05em"><span class="pstrut" style="height:2.7em"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em"></span></span><span class="base"><span class="strut" style="height:0.6444em"></span><span class="mord">25</span></span></span></span>. When the value of weights is close to 0 then they dont affect L2 regularization much but when the weight are large they have a huge impact on the L2 regularization.</li>
+<li class="">L2 regularization <strong>aims at getting the weights closer to 0 but not equal to 0</strong>. This implies that it is <strong>trying to reduce the overall complexity</strong> of the model.</li>
+<li class="">As it never makes the weights of the features completely equal to 0, it <strong>never removes or ignores any features</strong></li>
+<li class="">When <strong>weights</strong> of the features is <strong>close to 0</strong> it implies that the <strong>feature will not be influencing the models predictions</strong> alot.</li>
+<li class="">It always improves generalization in linear models.</li>
+</ul>
+<h1>Early Stopping</h1>
+<ul>
+<li class="">Early stopping is a technique used to halt the training process once the validation loss/monitoring metric begins to increase.</li>
+<li class="">It is a quick way to prevent overfitting, though not always the most robust method.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-early-stopping-works">How Early stopping Works<a href="#how-early-stopping-works" class="hash-link" aria-label="Direct link to How Early stopping Works" title="Direct link to How Early stopping Works" translate="no">​</a></h2>
+<ol>
+<li class="">Monitor a metric such as <strong>validation loss</strong> or <strong>validation accuracy</strong> during training.</li>
+<li class="">Define a <strong>patience parameter</strong> — the number of epochs to wait before stopping if no improvement is observed.</li>
+<li class="">Using the below example:</li>
+</ol>
+<table><thead><tr><th>Epoch</th><th>Training Loss</th><th>Validation Loss</th></tr></thead><tbody><tr><td>1</td><td>0.90</td><td>0.85 ✅</td></tr><tr><td>2</td><td>0.75</td><td>0.70 ✅</td></tr><tr><td>3</td><td>0.60</td><td>0.55 ✅</td></tr><tr><td>4</td><td>0.50</td><td>0.50 ✅ (best)</td></tr><tr><td>5</td><td>0.40</td><td>0.52 ❌</td></tr><tr><td>6</td><td>0.30</td><td>0.55 ❌</td></tr><tr><td>7</td><td>0.20</td><td>0.60 ❌</td></tr></tbody></table>
+<ul>
+<li class="">Suppose patience is set to 2.</li>
+<li class="">The validation loss is reducing upto 4th epoch and starts to increase from epoch 5</li>
+<li class="">The algorithm waits for 2 more epochs, If no improvement occurs by epoch 5+2 = 7 training stops, as it is not reducing the training stops at epoch 7 and the best model is taken from epoch 4.</li>
+<li class="">Training stops at the point where the model achieved its <strong>best validation performance</strong>, preventing further overfitting.</li>
+</ul>
+<h1>Dimensionality reduction</h1>
+<ul>
+<li class="">Process of <strong>reducing</strong> the number of input variables or <strong>features</strong> in the dataset without the loss of important information</li>
+</ul>
+<h1>Types of dimensionality reducing</h1>
+<ol>
+<li class="">Feature Selection</li>
+</ol>
+<ul>
+<li class="">Keep only important features</li>
+<li class="">Remove irrelevant ones</li>
+<li class="">Example:<!-- -->
+<ul>
+<li class="">Keep: age, salary</li>
+<li class="">Drop: random ID column</li>
+</ul>
+</li>
+</ul>
+<ol start="2">
+<li class="">Feature Extraction</li>
+</ol>
+<ul>
+<li class="">Create new features from old ones</li>
+<li class="">Example:<!-- -->
+<ul>
+<li class="">Principal Component Analysis (PCA)</li>
+<li class="">Combines multiple features into fewer components</li>
+</ul>
+</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="problems-faced-due-to-high-dimensional-data">Problems faced due to high dimensional data<a href="#problems-faced-due-to-high-dimensional-data" class="hash-link" aria-label="Direct link to Problems faced due to high dimensional data" title="Direct link to Problems faced due to high dimensional data" translate="no">​</a></h2>
+<ul>
+<li class="">Overfitting<!-- -->
+<ul>
+<li class="">As the no of features are very high the model will start memorizing rather than understanding patterns within itself</li>
+</ul>
+</li>
+<li class="">Computational cost increases</li>
+<li class="">Curse of Dimensionality<!-- -->
+<ul>
+<li class="">The algorithms efficiency and effectiveness is reduced because of higher dimensional data</li>
+<li class="">As the no of features increases the no of samples required for the model to generalize also increases</li>
+</ul>
+</li>
+<li class="">Loss of important informaton</li>
+</ul>
+<h1>Ways to prevent Dimentionality reduction</h1>
+<ul>
+<li class="">Feature selection<!-- -->
+<ul>
+<li class="">Removes useless features</li>
+</ul>
+</li>
+<li class="">Regularization<!-- -->
+<ul>
+<li class="">Reduces the complexity of the model</li>
+</ul>
+</li>
+</ul>
+<h1>Parameteric V/S Non Parametric Models</h1>
+<table><thead><tr><th>Parametric Models</th><th>Non Parametric Models</th></tr></thead><tbody><tr><td>Assume that the sample follows a particular distribution like gaussian, linear etc. Eg: In linear regression the model assumes the data is linear i.e. y= mx+c</td><td>It does not assume anything. Instead it learns all the patterns from the data directly</td></tr><tr><td>Faster</td><td>The complexity of the model grows as the dataset size increases</td></tr><tr><td>Eg: Linear regression, Logistic Regression</td><td>KNN, Decision Trees</td></tr><tr><td>Fixed no of parameters are present for eg: in linear regression its bias and weight</td><td>No fixed No of parameters</td></tr></tbody></table></div><footer class="theme-doc-footer docusaurus-mt-lg"><div class="row margin-top--sm theme-doc-footer-edit-meta-row"><div class="col noPrint_WFHX"><a href="https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/docs/ML/ml_foundations/md_utils/introduction.md" target="_blank" rel="noopener noreferrer" class="theme-edit-this-page"><svg fill="currentColor" height="20" width="20" viewBox="0 0 40 40" class="iconEdit_Z9Sw" aria-hidden="true"><g><path d="m34.5 11.7l-3 3.1-6.3-6.3 3.1-3q0.5-0.5 1.2-0.5t1.1 0.5l3.9 3.9q0.5 0.4 0.5 1.1t-0.5 1.2z m-29.5 17.1l18.4-18.5 6.3 6.3-18.4 18.4h-6.3v-6.2z"></path></g></svg>Edit this page</a></div><div class="col lastUpdated_JAkA"></div></div></footer></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--prev" href="/knowlegebase/docs/ML/ml_foundations/"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">ML Foundations</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/knowlegebase/docs/ML/ml_foundations/md_utils/data_preprocessing/"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">Data Preprocessing</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#1-supervised-learning" class="table-of-contents__link toc-highlight">1. Supervised Learning</a></li><li><a href="#2-unsupervised-learning" class="table-of-contents__link toc-highlight">2. Unsupervised Learning</a></li><li><a href="#3-reinforcement-learning" class="table-of-contents__link toc-highlight">3. Reinforcement Learning</a></li><li><a href="#4-self-supervised-learning" class="table-of-contents__link toc-highlight">4. Self-Supervised Learning</a></li><li><a href="#causes-for-overfitting" class="table-of-contents__link toc-highlight">Causes for overfitting</a></li><li><a href="#how-to-overcome-overfitting" class="table-of-contents__link toc-highlight">How to overcome overfitting</a></li><li><a href="#how-are-the-new-weights-and-bias-computed-in-gradient-descent" class="table-of-contents__link toc-highlight">How are the new weights and bias computed in gradient descent?</a></li><li><a href="#how-to-check-if-the-model-has-converged-or-not" class="table-of-contents__link toc-highlight">How to check if the model has converged or not?</a></li><li><a href="#1-epochs" class="table-of-contents__link toc-highlight">1. Epochs</a><ul><li><a href="#how-to-decide-the-number-of-epochs-needed-for-the-model-to-converge" class="table-of-contents__link toc-highlight">How to decide the number of epochs needed for the model to converge?</a></li></ul></li><li><a href="#2-learning-rate" class="table-of-contents__link toc-highlight">2. Learning Rate</a></li><li><a href="#3-batch-size" class="table-of-contents__link toc-highlight">3. Batch Size</a><ul><li><a href="#types-of-batches" class="table-of-contents__link toc-highlight">Types of Batches</a></li></ul></li><li><a href="#how-to-avoid-exploding-gradient" class="table-of-contents__link toc-highlight">How to avoid Exploding gradient</a></li><li><a href="#when-to-use-binning" class="table-of-contents__link toc-highlight">When to Use Binning?</a></li><li><a href="#advantages-of-binning" class="table-of-contents__link toc-highlight">Advantages of binning</a></li><li><a href="#types-of-regularization" class="table-of-contents__link toc-highlight">Types of Regularization</a><ul><li><a href="#1-l1-regularization" class="table-of-contents__link toc-highlight">1. L1 regularization</a></li><li><a href="#2-l2-regularization" class="table-of-contents__link toc-highlight">2. L2 Regularization</a></li></ul></li><li><a href="#how-early-stopping-works" class="table-of-contents__link toc-highlight">How Early stopping Works</a></li><li><a href="#problems-faced-due-to-high-dimensional-data" class="table-of-contents__link toc-highlight">Problems faced due to high dimensional data</a></li></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="footer__bottom text--center"><div class="footer__copyright">Copyright © 2026 Ritu Malage.</div></div></div></footer></div>
+</body>
+</html>
